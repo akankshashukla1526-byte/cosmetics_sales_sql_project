@@ -65,7 +65,5 @@ The cleaned data was visualized using Tableau to present insights in an intuitiv
 - Top products by revenue
 - Salesperson performance
 
-(Tableau dashboard screenshots or Tableau Public link can be added here.)
-
 ## Conclusion
 This project demonstrates a complete data analysis workflow using SQL and Tableau, from raw data cleaning to meaningful business insights and visualization. The findings can support data-driven decision-making related to sales strategy, inventory planning, and regional focus.
