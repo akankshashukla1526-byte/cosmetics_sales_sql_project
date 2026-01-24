@@ -21,6 +21,13 @@ The raw dataset was imported directly into MySQL for further processing.
 - *Tableau* – Data visualization
 - *GitHub* – Version control and project documentation
 
+## Business Questions
+1. How does total revenue change on a monthly basis?
+2. Which products contribute the most to overall revenue?
+3. Which countries generate the highest sales?
+4. Who are the top-performing salespersons?
+5. Is there a relationship between boxes shipped and revenue?
+
 ## Data Cleaning (SQL)
 The raw dataset was cleaned and prepared for analysis using SQL. The following steps were performed:
 - Renamed columns to improve consistency and readability
