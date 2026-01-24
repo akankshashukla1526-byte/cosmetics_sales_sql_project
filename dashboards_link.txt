@@ -1,0 +1,4 @@
+Cosmetics Sales Analysis Dashboard (Tableau Public)
+
+Link:
+   https://public.tableau.com/views/cosmetic_sales_dashboard/CosmeticsSalesAnalysisDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
