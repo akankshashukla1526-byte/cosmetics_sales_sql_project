@@ -32,6 +32,8 @@ SQL queries were written to answer each business question.
 
 
 ## Tableau Dashboard
+### Dashboard Preview
+![Cosmetics Sales Dashboard](dashboard_preview.png)
 🔗 *View Interactive Dashboard:*  
 https://public.tableau.com/views/cosmetic_sales_dashboard/CosmeticsSalesAnalysisDashboard?:language=en-US&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link
 
