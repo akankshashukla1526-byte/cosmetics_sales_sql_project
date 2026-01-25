@@ -19,6 +19,12 @@ revenue trends, top-performing products, countries, and salespersons.
 - Excel
 
 
+## Data Source
+- Public dataset sourced from Kaggle
+- Used strictly for learning and portfolio purposes
+- Data was cleaned, transformed and analyzed independently
+
+
 ## Data Cleaning
 - Removed duplicates
 - Standardized date formats
